@@ -1,0 +1,50 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "description": "Join the numbers and get to the 2048 tile!",
+    "url": "https://play2048.co/",
+    "category": "Puzzle",
+    "thumbnail": "https://images.unsplash.com/photo-1614332287897-cdc485fa562d?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "flappy-bird",
+    "title": "Flappy Bird",
+    "description": "Navigate through the pipes without hitting them.",
+    "url": "https://flappybird.io/",
+    "category": "Arcade",
+    "thumbnail": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "tetris",
+    "title": "Tetris",
+    "description": "The classic block-stacking puzzle game.",
+    "url": "https://tetris.com/play-tetris",
+    "category": "Puzzle",
+    "thumbnail": "https://images.unsplash.com/photo-1595015699178-27469d6ede91?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "dino-run",
+    "title": "Dino Run",
+    "description": "The iconic chrome dinosaur game.",
+    "url": "https://chromedino.com/",
+    "category": "Arcade",
+    "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "geometry-dash",
+    "title": "Geometry Dash",
+    "description": "Jump and fly your way through danger in this rhythm-based action platformer!",
+    "url": "https://geometry-dash.io/",
+    "category": "Rhythm",
+    "thumbnail": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?q=80&w=400&h=300&auto=format&fit=crop"
+  },
+  {
+    "id": "slope",
+    "title": "Slope",
+    "description": "Drive a ball in the 3D running game.",
+    "url": "https://slope-game.io/",
+    "category": "Action",
+    "thumbnail": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=400&h=300&auto=format&fit=crop"
+  }
+]
